@@ -1,0 +1,40 @@
+# Chặn toàn bộ mặc định
+/*
+
+# Luôn giữ chính file .gitignore này
+!/.gitignore
+
+# ==================== Chỉ lấy Code + Scenes + Cấu hình Unity ====================
+!/Assets/
+/Assets/*
+!/Assets/Scripts/
+!/Assets/Scripts.meta
+!/Assets/Scenes/
+!/Assets/Scenes.meta
+!/Packages/
+!/ProjectSettings/
+
+# ==================== Chặn rác IDE / build / ảnh / asset nặng ở mọi cấp ====================
+**/.vs/
+**/.vscode/
+**/.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.pdb
+*.mdb
+*.unitypackage
+*.png
+*.jpg
+*.jpeg
+*.wav
+*.mp3
+*.ogg
+*.apk
+*.ipa
+*.exe
+*.dll
+*.assets
+*.resS
